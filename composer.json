@@ -16210,7 +16210,7 @@
         "wpackagist-plugin/yds-support-ticket-system": "<=1.0",
         "wpackagist-plugin/years-since": "<=1.4.1",
         "wpackagist-plugin/yeemail": "<=2.1.4",
-        "wpackagist-plugin/yellow-pencil-visual-theme-customizer": "<=7.6.4",
+        "wpackagist-plugin/yellow-pencil-visual-theme-customizer": "<= 7.6.7.0",
         "wpackagist-plugin/yellow-yard": "<=2.7.27",
         "wpackagist-plugin/yesno": "<1.0.12",
         "wpackagist-plugin/yet-another-related-posts-plugin": "<= 5.30.10.0",
