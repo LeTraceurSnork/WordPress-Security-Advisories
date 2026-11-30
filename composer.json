@@ -2091,7 +2091,7 @@
         "wpackagist-plugin/cache-images": "<=3.1",
         "wpackagist-plugin/caching-compatible-cookie-optin-and-javascript": "<=0.0.10",
         "wpackagist-plugin/cackle": "<=4.33",
-        "wpackagist-plugin/caddy": "<=1.9.7",
+        "wpackagist-plugin/caddy": "<=1.9.7 || >=3.0.0,<3.2.1",
         "wpackagist-plugin/cafe-api": "<=1.0.0",
         "wpackagist-plugin/cafe-lite": "<= 2.2.1.0",
         "wpackagist-plugin/cal-com": "<=1.0.0",
