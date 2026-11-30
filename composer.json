@@ -1904,7 +1904,7 @@
         "wpackagist-plugin/broken-link-checker-seo": "<= 1.2.6.0",
         "wpackagist-plugin/broken-link-finder": "<= 2.5.0.0",
         "wpackagist-plugin/broken-link-manager": "<=0.6.5",
-        "wpackagist-plugin/broken-link-notifier": "<= 2.0.0.0",
+        "wpackagist-plugin/broken-link-notifier": "<= 2.0.0.3",
         "wpackagist-plugin/broken-links-remover": "<=1.2.2",
         "wpackagist-plugin/browse-as": "<=0.2",
         "wpackagist-plugin/browser-address-bar-color": "<=3.3",
