@@ -8979,6 +8979,7 @@
         "wpackagist-plugin/parone": "<=1.17.1",
         "wpackagist-plugin/parsi-font": "<4.3",
         "wpackagist-plugin/parsian-bank-gateway-for-woocommerce": "<=1.0",
+        "wpackagist-plugin/parsigate": "<=1.2.0",
         "wpackagist-plugin/partdo-core": "<=1.0.9",
         "wpackagist-plugin/participants-database": "<= 2.7.8.5",
         "wpackagist-plugin/particle-background": "<=1.0.2",
