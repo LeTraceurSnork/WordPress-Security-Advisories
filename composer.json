@@ -14185,7 +14185,7 @@
         "wpackagist-plugin/woocommerce-discounts-plus": "<3.4.5",
         "wpackagist-plugin/woocommerce-display-products-by-tags": "<=1.0.0",
         "wpackagist-plugin/woocommerce-dropshipping": "<= 5.2.4.0",
-        "wpackagist-plugin/woocommerce-dynamic-gallery": "<=3.0.1",
+        "wpackagist-plugin/woocommerce-dynamic-gallery": "<= 3.6.1.0",
         "wpackagist-plugin/woocommerce-ean-payment-gateway": "<6.1.0",
         "wpackagist-plugin/woocommerce-easy-booking-system": "<=3.4.0",
         "wpackagist-plugin/woocommerce-email-customizer": "<=3.9.5",
