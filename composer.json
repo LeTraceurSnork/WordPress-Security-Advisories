@@ -7262,6 +7262,7 @@
         "wpackagist-plugin/linkmyposts": "<=1.0",
         "wpackagist-plugin/linkpizza-manager": "<=5.5.5",
         "wpackagist-plugin/linkpreview": "<=1.6.7",
+        "wpackagist-plugin/links-auto-replacer": "<=2.2.4",
         "wpackagist-plugin/links-in-captions": "<=1.2",
         "wpackagist-plugin/links-shortcode": "<=1.8.3",
         "wpackagist-plugin/linksy-search-and-replace": "<=1.0.4",
