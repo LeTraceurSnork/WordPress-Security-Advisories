@@ -5729,7 +5729,7 @@
         "wpackagist-plugin/google-maps": "<=2.1.3",
         "wpackagist-plugin/google-maps-advanced": "<=5.11",
         "wpackagist-plugin/google-maps-anywhere": "<=1.2.6.3",
-        "wpackagist-plugin/google-maps-easy": "<= 1.14.6.0",
+        "wpackagist-plugin/google-maps-easy": "<= 1.18.0.0",
         "wpackagist-plugin/google-maps-easy-pro": "1.6.0",
         "wpackagist-plugin/google-maps-for-wordpress": "<=1.0.3",
         "wpackagist-plugin/google-maps-gpx-viewer": "<=3.6",
