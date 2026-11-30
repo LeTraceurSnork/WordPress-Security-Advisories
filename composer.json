@@ -11683,7 +11683,7 @@
         "wpackagist-plugin/snazzy-cacheable-facebook-feed": "<=2.5",
         "wpackagist-plugin/snazzy-maps": "<=1.1.4",
         "wpackagist-plugin/snazzyadmin-wp-admin-theme": "<=1.0.2",
-        "wpackagist-plugin/sneeit-framework": "<=8.3",
+        "wpackagist-plugin/sneeit-framework": "<= 8.7.0.0",
         "wpackagist-plugin/snillrik-restaurant-menu": "<= 2.3.0.0",
         "wpackagist-plugin/snipe-nginx-cache": "<=1.0.4.2",
         "wpackagist-plugin/sniplets": "<1.2.3",
