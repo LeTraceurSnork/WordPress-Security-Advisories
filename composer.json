@@ -7155,7 +7155,7 @@
         "wpackagist-plugin/leira-roles": "<=1.1.9",
         "wpackagist-plugin/lemonade-sna-pinterest-edition": "<=2.0",
         "wpackagist-plugin/len-slider": "<=2.0.11",
-        "wpackagist-plugin/lenix-elementor-leads-addon": "<=1.8.2",
+        "wpackagist-plugin/lenix-elementor-leads-addon": "<= 2.0.0.0",
         "wpackagist-plugin/lenix-scss-compiler": "<=1.2",
         "wpackagist-plugin/lenxel-core": "<= 1.2.5.0",
         "wpackagist-plugin/leopard-wordpress-offload-media": "<= 3.1.1.0",
