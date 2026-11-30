@@ -16018,7 +16018,7 @@
         "wpackagist-plugin/wps-cleaner": "<=1.4.4",
         "wpackagist-plugin/wps-hide-login": "<= 1.9.16.3",
         "wpackagist-plugin/wps-limit-login": "<= 1.5.9.3",
-        "wpackagist-plugin/wps-team": "<= 3.4.4.0",
+        "wpackagist-plugin/wps-team": "<= 4.2.2.0",
         "wpackagist-plugin/wps-telegram-chat": "<=4.6.0",
         "wpackagist-plugin/wps-visitor-counter": "<=1.4.8",
         "wpackagist-plugin/wpsc-mijnpress": "<=0.0.1",
