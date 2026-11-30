@@ -7869,7 +7869,7 @@
         "wpackagist-plugin/memberpress": "<= 1.14.1.0",
         "wpackagist-plugin/memberpress-corporate": "<=1.5.39",
         "wpackagist-plugin/memberpress-downloads": "<=1.2.5",
-        "wpackagist-plugin/members": "<= 3.2.22.0",
+        "wpackagist-plugin/members": "<= 3.3.0.0",
         "wpackagist-plugin/members-import": "<=1.4.2",
         "wpackagist-plugin/members-list": "<=4.3.6",
         "wpackagist-plugin/members-page-only-for-logged-in-users": "<=1.4.2",
