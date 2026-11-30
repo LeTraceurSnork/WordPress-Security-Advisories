@@ -8121,7 +8121,7 @@
         "wpackagist-plugin/monsters-editor-10-for-wp-super-edit": "<=1.1",
         "wpackagist-plugin/month-name-translation-benaceur": "<=2.3.7",
         "wpackagist-plugin/montonio-for-woocommerce": "<=10.1.2",
-        "wpackagist-plugin/mooberry-book-manager": "<=4.15.12 || 4.16.2",
+        "wpackagist-plugin/mooberry-book-manager": "<= 4.16.2.0",
         "wpackagist-plugin/moolamojo": "<=0.7.4.1",
         "wpackagist-plugin/moose-elementor-kit": "<=1.0.0",
         "wpackagist-plugin/moosend-email-marketing": "<=1.0.189",
