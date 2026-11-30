@@ -5707,7 +5707,7 @@
         "wpackagist-plugin/google-analytics-top-posts-widget": "<=1.5.5",
         "wpackagist-plugin/google-apps-login": "<=3.4.4",
         "wpackagist-plugin/google-authenticator": "<= 0.55.0.0",
-        "wpackagist-plugin/google-calendar-events": "<= 3.5.9.0",
+        "wpackagist-plugin/google-calendar-events": "<= 4.3.3.0",
         "wpackagist-plugin/google-captcha": "<= 1.78.0.0",
         "wpackagist-plugin/google-cse": "<=1.0.7",
         "wpackagist-plugin/google-distance-calculator": "<= 3.1.1.0",
