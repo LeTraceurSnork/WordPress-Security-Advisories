@@ -9796,6 +9796,7 @@
         "wpackagist-plugin/profile-extra-fields": "<= 1.3.7.0",
         "wpackagist-plugin/profile-widget-ninja": "<=4.3",
         "wpackagist-plugin/profilegrid-user-profiles-groups-and-communities": "<= 6.0.0.2",
+        "wpackagist-plugin/profilepress": "<=4.18.0",
         "wpackagist-plugin/profilepress-pro": "<=4.11.1",
         "wpackagist-plugin/profilepro": "<=1.3",
         "wpackagist-plugin/profiler-what-slowing-down": "<=1.0.0",
