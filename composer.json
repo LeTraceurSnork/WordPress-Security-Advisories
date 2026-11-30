@@ -10900,7 +10900,7 @@
         "wpackagist-plugin/seopress-for-mainwp": "<=1.4",
         "wpackagist-plugin/seos-contact-form": "<=1.8.0",
         "wpackagist-plugin/seosamba-webmasters": "<=1.0.5",
-        "wpackagist-plugin/seowriting": "<=1.12.5",
+        "wpackagist-plugin/seowriting": "<= 1.15.0.0",
         "wpackagist-plugin/sepa-girocode": "<=0.5.1",
         "wpackagist-plugin/sepay-gateway": "<=1.1.20",
         "wpackagist-plugin/sequel": "<=1.0.11",
