@@ -14369,6 +14369,7 @@
         "wpackagist-plugin/wordapp-mobile-app": ">=1.17.1,<=2.0.3",
         "wpackagist-plugin/wordcamp-talks": "<1.0.0-beta3",
         "wpackagist-plugin/wordcents": "<=1.3.03.27",
+        "wpackagist-plugin/wordclever-ai-content-writer": "<=1.1.5",
         "wpackagist-plugin/wordfence": "<=7.6.0",
         "wpackagist-plugin/wordlift": "<= 3.54.15.0",
         "wpackagist-plugin/wordpress-23-related-posts-plugin": "<= 3.6.4.0",
