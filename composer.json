@@ -4677,7 +4677,7 @@
         "wpackagist-plugin/export-users-data-csv": "<=2.1",
         "wpackagist-plugin/export-users-data-distinct": "<=1.3",
         "wpackagist-plugin/export-users-to-csv": "<=1.1.1",
-        "wpackagist-plugin/export-woocommerce": "<=2.0.15",
+        "wpackagist-plugin/export-woocommerce": "<= 2.4.3.0",
         "wpackagist-plugin/export-woocommerce-customer-list": "<=2.0.67",
         "wpackagist-plugin/export-wp-page-to-static-html": "<= 6.0.0.0",
         "wpackagist-plugin/exportfeed-for-woocommerce-google-product-feed": "<=1.2.4",
