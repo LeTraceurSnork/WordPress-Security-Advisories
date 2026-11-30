@@ -4132,6 +4132,7 @@
         "wpackagist-plugin/easy-svg": "<= 4.0.0.0",
         "wpackagist-plugin/easy-svg-image-allow": "<=1.0",
         "wpackagist-plugin/easy-svg-upload": "<= 1.1.0.0",
+        "wpackagist-plugin/easy-swipebox": "<=1.1.2",
         "wpackagist-plugin/easy-table": "<= 1.6.0.0",
         "wpackagist-plugin/easy-table-booking": "<=1.0.0",
         "wpackagist-plugin/easy-table-of-contents": "<= 2.0.80.0",
