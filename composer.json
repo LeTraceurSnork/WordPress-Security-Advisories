@@ -11261,7 +11261,7 @@
         "wpackagist-plugin/simple-matomo-tracking-code": "<=1.1.0",
         "wpackagist-plugin/simple-matted-thumbnails": "<=1.01",
         "wpackagist-plugin/simple-media-directory": "<=1.4.3",
-        "wpackagist-plugin/simple-membership": "<= 4.8.4.0",
+        "wpackagist-plugin/simple-membership": "<= 4.9.0.0",
         "wpackagist-plugin/simple-membership-after-login-redirection": "<=1.6",
         "wpackagist-plugin/simple-membership-custom-messages": "<=2.4",
         "wpackagist-plugin/simple-membership-mailchimp-integration": "<=1.9.7",
