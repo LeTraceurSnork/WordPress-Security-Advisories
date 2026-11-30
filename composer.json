@@ -9308,6 +9308,7 @@
         "wpackagist-plugin/plainview-activity-monitor": "<20180826",
         "wpackagist-plugin/plainview-protect-passwords": "<=1.4",
         "wpackagist-plugin/planaday-api": "<=11.4",
+        "wpackagist-plugin/planet-pay-payment": "<=5.4.4",
         "wpackagist-plugin/planetcalc": "<=2.2",
         "wpackagist-plugin/planetstudio-payment-gateway": "<=1.3.3",
         "wpackagist-plugin/planning-center-online-giving": "<=1.0.0",
