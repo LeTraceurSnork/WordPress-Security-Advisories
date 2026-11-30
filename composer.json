@@ -15867,6 +15867,7 @@
         "wpackagist-plugin/wpc-countdown-timer": "<=3.1.4",
         "wpackagist-plugin/wpc-estimated-delivery-date": "<=4.0.1",
         "wpackagist-plugin/wpc-grouped-product": "<=4.4.2",
+        "wpackagist-plugin/wpc-linked-variation": "<=4.6.0",
         "wpackagist-plugin/wpc-name-your-price": "<= 2.2.4.0",
         "wpackagist-plugin/wpc-order-tip": "<=3.3.0",
         "wpackagist-plugin/wpc-product-options": "<= 4.0.5.0",
