@@ -10737,7 +10737,7 @@
         "wpackagist-plugin/se-html5-album-audio-player": "<=1.1.0",
         "wpackagist-plugin/seamless-donations": "<=5.1.12",
         "wpackagist-plugin/search-analytics": "< 1.5.0.0-dev",
-        "wpackagist-plugin/search-and-replace": "<=3.2.2",
+        "wpackagist-plugin/search-and-replace": "<= 3.2.3.0",
         "wpackagist-plugin/search-and-share": "<=0.9.3",
         "wpackagist-plugin/search-autocomplete": "<1.0.9",
         "wpackagist-plugin/search-cloud-one": "<=2.2.5",
