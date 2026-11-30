@@ -14370,6 +14370,7 @@
         "wpackagist-plugin/wordcamp-talks": "<1.0.0-beta3",
         "wpackagist-plugin/wordcents": "<=1.3.03.27",
         "wpackagist-plugin/wordfence": "<=7.6.0",
+        "wpackagist-plugin/wordform": "<=4.1.5",
         "wpackagist-plugin/wordlift": "<= 3.54.15.0",
         "wpackagist-plugin/wordpress-23-related-posts-plugin": "<= 3.6.4.0",
         "wpackagist-plugin/wordpress-access-control": "<=4.0.13",
