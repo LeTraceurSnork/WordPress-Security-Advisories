@@ -13126,7 +13126,7 @@
         "wpackagist-plugin/updownupdown-postcomment-voting": "<=1.1",
         "wpackagist-plugin/updraft": "<=0.6.1",
         "wpackagist-plugin/updraftcentral": "0.8.23",
-        "wpackagist-plugin/updraftplus": "<= 1.26.7.0 || >= 2.0.0.0-dev < 2.26.8.26-dev",
+        "wpackagist-plugin/updraftplus": "<= 1.26.14.0 || >= 2.0.0.0-dev <= 2.26.16.25",
         "wpackagist-plugin/updraftplus-pro": "<2.22.3",
         "wpackagist-plugin/uper-elementor": "<=1.0.5",
         "wpackagist-plugin/upi-qr-code-payment-for-woocommerce": "<= 1.6.3.0",
