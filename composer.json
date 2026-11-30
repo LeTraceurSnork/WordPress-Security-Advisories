@@ -7992,7 +7992,7 @@
         "wpackagist-plugin/minimalistic-event-manager": "<=1.1.1",
         "wpackagist-plugin/minimum-password-strength": "<=1.2.0",
         "wpackagist-plugin/minimum-purchase-for-woocommerce": "<=2.0.0.1",
-        "wpackagist-plugin/miniorange-2-factor-authentication": "<= 6.3.0.0 || >= 18.0.0.0-dev <= 19.2.0.0",
+        "wpackagist-plugin/miniorange-2-factor-authentication": "<= 6.6.0.0 || >= 18.0.0.0-dev <= 19.2.0.0",
         "wpackagist-plugin/miniorange-discord-integration": "<= 2.2.4.0",
         "wpackagist-plugin/miniorange-firebase-sms-otp-verification": "<= 3.6.2.0",
         "wpackagist-plugin/miniorange-google-authenticator": "<= 1.0.7.0",
