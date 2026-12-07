@@ -4396,7 +4396,7 @@
         "wpackagist-plugin/embed-google-photos-album-easily": "<= 2.2.1.0",
         "wpackagist-plugin/embed-html5-game": "<=1.3",
         "wpackagist-plugin/embed-ispring": "<=1.0",
-        "wpackagist-plugin/embed-lottie-player": "<=1.1.8",
+        "wpackagist-plugin/embed-lottie-player": "<= 1.3.0.0",
         "wpackagist-plugin/embed-office-viewer": "<=2.2.6",
         "wpackagist-plugin/embed-pdf-viewer": "<= 2.4.7.0",
         "wpackagist-plugin/embed-pdf-wpforms": "<=1.1.5",
