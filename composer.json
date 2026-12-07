@@ -4896,7 +4896,7 @@
         "wpackagist-plugin/feeds-for-youtube": "< 2.6.4.0-dev",
         "wpackagist-plugin/feedstats-de": "<2.4",
         "wpackagist-plugin/feedweb": "<=3.0.10",
-        "wpackagist-plugin/feedwordpress": "<= 2026.0517.0.0",
+        "wpackagist-plugin/feedwordpress": "<= 2026.1030.0.0",
         "wpackagist-plugin/feedzy-rss-feeds": "<= 5.2.13.0",
         "wpackagist-plugin/felan-framework": "<=1.1.4",
         "wpackagist-plugin/fence-url": "<=2.0.0",
