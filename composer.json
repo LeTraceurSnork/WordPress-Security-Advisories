@@ -13572,7 +13572,7 @@
         "wpackagist-plugin/wc-lottery": "<=2.2.9",
         "wpackagist-plugin/wc-messaging": "<1.4.14",
         "wpackagist-plugin/wc-multi-currency": "<=1.5.5",
-        "wpackagist-plugin/wc-multishipping": "<= 3.0.2.0",
+        "wpackagist-plugin/wc-multishipping": "<= 3.0.7.0",
         "wpackagist-plugin/wc-multivendor-marketplace": "<= 3.8.3.0",
         "wpackagist-plugin/wc-multivendor-membership": "<= 2.12.0.0",
         "wpackagist-plugin/wc-myparcel-belgium": "<=4.5.5-beta",
