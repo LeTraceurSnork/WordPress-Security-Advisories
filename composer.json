@@ -13113,6 +13113,7 @@
         "wpackagist-plugin/unsafe-mimetypes": "<=0.1.4",
         "wpackagist-plugin/unusedcss": "<= 2.4.4.0",
         "wpackagist-plugin/unyson": "<= 2.7.30.0",
+        "wpackagist-plugin/unzer-payments": "<=2.2.1",
         "wpackagist-plugin/up-down-image-slideshow-gallery": "<=12.0",
         "wpackagist-plugin/upc-ean-barcode-generator": "<=2.0.2",
         "wpackagist-plugin/upcasted-s3-offload": "<= 3.1.0.0",
