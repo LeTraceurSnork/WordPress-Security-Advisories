@@ -6854,7 +6854,7 @@
         "wpackagist-plugin/jvm-woocommerce-wishlist": "<=1.2.6",
         "wpackagist-plugin/jw-player-7-for-wp": "<= 2.3.11.0",
         "wpackagist-plugin/jw-player-plugin-for-wordpress": "<= 2.1.14.0",
-        "wpackagist-plugin/jwp-a11y": "<=4.1.7",
+        "wpackagist-plugin/jwp-a11y": "< 5.0.0.0-dev",
         "wpackagist-plugin/jwt-auth": "<=2.1.0",
         "wpackagist-plugin/k-elements": "< 5.5.0.0-dev",
         "wpackagist-plugin/kadence-blocks": "<= 3.8.0.2",
