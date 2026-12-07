@@ -1566,7 +1566,7 @@
         "wpackagist-plugin/better-wp-security": "<= 9.3.1.0",
         "wpackagist-plugin/betterdocs": "<= 4.8.1.0",
         "wpackagist-plugin/betterdocs-pro": "<= 3.8.0.0",
-        "wpackagist-plugin/betterlinks": "<= 3.1.0.0",
+        "wpackagist-plugin/betterlinks": "<= 3.1.7.0",
         "wpackagist-plugin/betteroptin": "*",
         "wpackagist-plugin/beyondcart": "<=3.0.1",
         "wpackagist-plugin/beyondseo": "<=1.3.6",
