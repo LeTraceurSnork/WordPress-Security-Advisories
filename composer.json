@@ -9884,7 +9884,7 @@
         "wpackagist-plugin/push-envoy": "<=1.0.0",
         "wpackagist-plugin/push-monkey-desktop-push-notifications": "<=3.9",
         "wpackagist-plugin/push-notification-by-feedify": "<= 2.4.5.0",
-        "wpackagist-plugin/push-notification-for-post-and-buddypress": "<= 3.23.0.0",
+        "wpackagist-plugin/push-notification-for-post-and-buddypress": "<= 3.24.0.0",
         "wpackagist-plugin/push-notification-for-wp-by-pushassist": "<=3.0.8",
         "wpackagist-plugin/push-notification-mobile-and-web-app": "<=2.0.3",
         "wpackagist-plugin/push-notifications-for-wp": "<6.0.1",
