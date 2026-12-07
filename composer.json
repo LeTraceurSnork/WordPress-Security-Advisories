@@ -6030,7 +6030,7 @@
         "wpackagist-plugin/helper": "<=1.1.4",
         "wpackagist-plugin/helpful": "<= 4.5.25.0",
         "wpackagist-plugin/helpfulcrowd-product-reviews": "<=1.2.9",
-        "wpackagist-plugin/helpgent": "<=2.2.4",
+        "wpackagist-plugin/helpgent": "<= 3.1.6.0",
         "wpackagist-plugin/helpie-faq": "<= 1.45.0.0",
         "wpackagist-plugin/hercules-core": "<= 7.4.0.0",
         "wpackagist-plugin/hermit": "<=3.1.6",
