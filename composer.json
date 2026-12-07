@@ -7432,7 +7432,7 @@
         "wpackagist-plugin/login-with-salesforce": "<=1.0.2",
         "wpackagist-plugin/login-with-vipps": "<=1.3.3",
         "wpackagist-plugin/login-with-yourmembership": "<= 1.1.7.0",
-        "wpackagist-plugin/loginizer": "<= 1.9.2.0",
+        "wpackagist-plugin/loginizer": "<= 2.1.3.0",
         "wpackagist-plugin/loginizer-security": "<=1.9.2",
         "wpackagist-plugin/loginplus": "<=1.2",
         "wpackagist-plugin/loginpress": "<= 3.3.1.0",
