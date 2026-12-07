@@ -2921,7 +2921,7 @@
         "wpackagist-plugin/continually": "<=4.3.1",
         "wpackagist-plugin/continue-shopping-from-cart-page": "<=1.3",
         "wpackagist-plugin/continuous-announcement-scroller": "<=13.0",
-        "wpackagist-plugin/continuous-image-carousel-with-lightbox": "<=1.0.15",
+        "wpackagist-plugin/continuous-image-carousel-with-lightbox": "<= 2.0.0.0",
         "wpackagist-plugin/contractor-contact-form-website-to-workflow-tool": "<=4.0.0",
         "wpackagist-plugin/contribuinte-checkout": "<=2.0.03",
         "wpackagist-plugin/control-block-patterns": "<=1.3.5.4",
