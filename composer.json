@@ -2349,7 +2349,7 @@
         "wpackagist-plugin/cf7-styler": "<= 1.7.6.0",
         "wpackagist-plugin/cf7-styler-for-divi": "<= 4.1.0.0",
         "wpackagist-plugin/cf7-submission-dom-tracking": "<=2.0",
-        "wpackagist-plugin/cf7-submissions": "<=0.26",
+        "wpackagist-plugin/cf7-submissions": "<= 0.27.0.0",
         "wpackagist-plugin/cf7-summary-and-print": "<=1.2.5",
         "wpackagist-plugin/cf7-sweet-alert-popup": "<=1.6.5",
         "wpackagist-plugin/cf7-telegram": "<=0.8.5",
