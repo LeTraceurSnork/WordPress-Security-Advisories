@@ -948,7 +948,7 @@
         "wpackagist-plugin/antihacker": "<= 4.52.0.0",
         "wpackagist-plugin/antispam-bee": "<=2.11.3",
         "wpackagist-plugin/antivirus": "<1.1",
-        "wpackagist-plugin/antom-payments": "<=2.0.11",
+        "wpackagist-plugin/antom-payments": "< 2.0.12.0-dev",
         "wpackagist-plugin/anual-archive": "<=1.6.0",
         "wpackagist-plugin/any-hostname": "<=1.0.6",
         "wpackagist-plugin/any-news-ticker": "<=3.1.1",
