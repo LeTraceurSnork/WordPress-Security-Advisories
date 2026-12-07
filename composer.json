@@ -14887,7 +14887,7 @@
         "wpackagist-plugin/wp-facebook-messenger": "<=1.0",
         "wpackagist-plugin/wp-facebook-reviews": "<= 13.9.0.0",
         "wpackagist-plugin/wp-facethumb": "<=1.0",
-        "wpackagist-plugin/wp-facturaone": "<=5.36",
+        "wpackagist-plugin/wp-facturaone": "<= 5.60.0.0",
         "wpackagist-plugin/wp-fade-in-text-news": "<=12.0",
         "wpackagist-plugin/wp-fail2ban": "<4.0.5",
         "wpackagist-plugin/wp-fancybox": "<= 1.0.4.0",
