@@ -7822,7 +7822,7 @@
         "wpackagist-plugin/medinik-core": "<=1.3.6",
         "wpackagist-plugin/medma-matix": "<=1.0.0",
         "wpackagist-plugin/meenews": "<=5.1.0",
-        "wpackagist-plugin/meet-my-team": "<=2.0.5",
+        "wpackagist-plugin/meet-my-team": "<= 2.1.1.0",
         "wpackagist-plugin/meeting-list": "<=0.11",
         "wpackagist-plugin/meeting-scheduler-by-vcita": "<= 4.6.0.0",
         "wpackagist-plugin/meetinghub": "<= 1.26.4.0",
