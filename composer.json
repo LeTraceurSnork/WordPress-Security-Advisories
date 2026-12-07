@@ -6384,6 +6384,7 @@
         "wpackagist-plugin/images-optimizer": "<=3.3",
         "wpackagist-plugin/images-to-webp": "< 1.9.0.0-dev",
         "wpackagist-plugin/imageseo": "<= 3.1.1.0",
+        "wpackagist-plugin/imagify": "<=2.3.4",
         "wpackagist-plugin/imaq-core": "<=1.2.1",
         "wpackagist-plugin/imbachat-widget": "<=3.1.4",
         "wpackagist-plugin/imdb-info-box": "<=2.0",
