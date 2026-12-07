@@ -13964,6 +13964,7 @@
         "wpackagist-plugin/woo-conditional-product-fees-for-checkout": "<= 4.4.0.0",
         "wpackagist-plugin/woo-confirmation-email": "<=3.5.0",
         "wpackagist-plugin/woo-country-restrictions-advanced": ">=1.0.0,<=1.14.0",
+        "wpackagist-plugin/woo-coupon-box": "<=2.1.14",
         "wpackagist-plugin/woo-coupon-usage": "<= 7.8.1.0",
         "wpackagist-plugin/woo-currency": "<= 2.2.5.0",
         "wpackagist-plugin/woo-custom-and-sequential-order-number": "<=2.6.0",
