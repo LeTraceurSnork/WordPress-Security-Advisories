@@ -7138,6 +7138,7 @@
         "wpackagist-plugin/learnpress-course-review": "<= 4.2.2.0",
         "wpackagist-plugin/learnpress-import-export": "<= 4.1.4.0",
         "wpackagist-plugin/learnpress-sepay-payment": "< 4.0.3.0-dev",
+        "wpackagist-plugin/learnpress-wishlist": "<=4.1.1",
         "wpackagist-plugin/leartes-try-exchange-rates": "<=2.1",
         "wpackagist-plugin/learts-addons": "<1.7.5",
         "wpackagist-plugin/leco-client-portal": "<=5.6.2",
