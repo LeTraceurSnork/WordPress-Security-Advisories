@@ -8792,7 +8792,7 @@
         "wpackagist-plugin/ops-robots-txt": "<= 2.0.0.0",
         "wpackagist-plugin/opt-in-hound": "<=1.4.3",
         "wpackagist-plugin/opt-in-panda": "<=2.6.2",
-        "wpackagist-plugin/opti-behavior": "<=1.9.2.1",
+        "wpackagist-plugin/opti-behavior": "<= 1.11.0.0",
         "wpackagist-plugin/opti-marketing": "<=2.0.9",
         "wpackagist-plugin/optima-express": "<= 9.0.1.0",
         "wpackagist-plugin/optimate-ads": "<=1.0.3",
