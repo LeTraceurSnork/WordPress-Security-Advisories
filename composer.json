@@ -12101,7 +12101,7 @@
         "wpackagist-plugin/subscriber": "<=1.3.4",
         "wpackagist-plugin/subscribers-com": "<=1.5.3",
         "wpackagist-plugin/subscribers-text-counter": "<=1.7",
-        "wpackagist-plugin/subscription": "<= 1.9.1.0",
+        "wpackagist-plugin/subscription": "<= 2.5.1.0",
         "wpackagist-plugin/subscriptiondna": "<=2.1",
         "wpackagist-plugin/subscriptions-for-woocommerce": "<= 2.1.0.0",
         "wpackagist-plugin/subscriptions-memberships-for-paypal": "<= 1.1.7.0",
