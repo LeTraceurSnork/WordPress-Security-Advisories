@@ -4806,7 +4806,7 @@
         "wpackagist-plugin/farazsms": "<=2.7.3",
         "wpackagist-plugin/fare-calculator": "<=1.1",
         "wpackagist-plugin/fareharbor": "<=3.6.7",
-        "wpackagist-plugin/fast-courier-shipping-freight": "<= 5.2.3.0",
+        "wpackagist-plugin/fast-courier-shipping-freight": "< 5.2.5.0-dev",
         "wpackagist-plugin/fast-custom-social-share-by-codebard": "<= 1.1.2.0",
         "wpackagist-plugin/fast-ebay-listings": "<=2.12.15",
         "wpackagist-plugin/fast-fancy-filter-3f": "<=1.2.2",
