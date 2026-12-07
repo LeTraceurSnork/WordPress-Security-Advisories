@@ -12432,7 +12432,7 @@
         "wpackagist-plugin/testimonial-slider-and-showcase": "<=2.3.6",
         "wpackagist-plugin/testimonial-slider-shortcode": "<= 1.1.9.0",
         "wpackagist-plugin/testimonial-slider-showcase-pro": "<= 2.3.15.0",
-        "wpackagist-plugin/testimonial-widgets": "<= 1.4.13.0",
+        "wpackagist-plugin/testimonial-widgets": "< 1.4.14.0-dev",
         "wpackagist-plugin/testimonials": "<=3.0.1",
         "wpackagist-plugin/testimonials-carousel-elementor": "<= 11.6.2.0",
         "wpackagist-plugin/testimonials-creator": "1.6",
