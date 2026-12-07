@@ -10742,7 +10742,7 @@
         "wpackagist-plugin/search-autocomplete": "<1.0.9",
         "wpackagist-plugin/search-cloud-one": "<=2.2.5",
         "wpackagist-plugin/search-console": "<=2.1.1",
-        "wpackagist-plugin/search-everything": "<= 8.1.6.0",
+        "wpackagist-plugin/search-everything": "<= 8.1.9.0",
         "wpackagist-plugin/search-exclude": "<= 2.5.7.0",
         "wpackagist-plugin/search-field-for-gravity-forms": "<=0.5",
         "wpackagist-plugin/search-filter": "<= 1.2.17.0",
