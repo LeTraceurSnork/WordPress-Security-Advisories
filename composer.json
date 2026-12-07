@@ -8231,7 +8231,7 @@
         "wpackagist-plugin/multiple-admin-emails": "<=1.0",
         "wpackagist-plugin/multiple-domain": "<=1.0.2",
         "wpackagist-plugin/multiple-location-google-map": "<=1.1",
-        "wpackagist-plugin/multiple-pages-generator-by-porthas": "< 4.2.5.0-dev",
+        "wpackagist-plugin/multiple-pages-generator-by-porthas": "<= 4.2.6.0",
         "wpackagist-plugin/multiple-post-passwords": "<=1.1.1",
         "wpackagist-plugin/multiple-post-type-order": "<=1.10.0",
         "wpackagist-plugin/multiple-roles": "<1.3.7",
