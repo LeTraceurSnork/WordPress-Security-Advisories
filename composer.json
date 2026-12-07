@@ -3264,7 +3264,7 @@
         "wpackagist-plugin/custom-database-tables": "<=2.1.34",
         "wpackagist-plugin/custom-email-options": "*",
         "wpackagist-plugin/custom-emails-for-woocommerce": "<=3.5.1",
-        "wpackagist-plugin/custom-facebook-feed": "<= 4.13.0.0",
+        "wpackagist-plugin/custom-facebook-feed": "<= 4.15.1.0",
         "wpackagist-plugin/custom-field-bulk-editor": "<=1.9.1",
         "wpackagist-plugin/custom-field-finder": "<=0.3",
         "wpackagist-plugin/custom-field-for-wp-job-manager": "<= 1.4.0.0",
