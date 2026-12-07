@@ -1671,7 +1671,7 @@
         "wpackagist-plugin/blog-designer": "<= 3.1.8.0",
         "wpackagist-plugin/blog-designer-for-elementor": "<=1.1.7",
         "wpackagist-plugin/blog-designer-for-post-and-widget": "<=2.5.1 || 2.7.7",
-        "wpackagist-plugin/blog-designer-pack": "<= 4.0.0.0",
+        "wpackagist-plugin/blog-designer-pack": "<= 4.0.14.0",
         "wpackagist-plugin/blog-designer-pro": "<= 3.4.8.0",
         "wpackagist-plugin/blog-filter": "<= 1.7.6.0",
         "wpackagist-plugin/blog-floating-button": "<= 1.4.20.0",
