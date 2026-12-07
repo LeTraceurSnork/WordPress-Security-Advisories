@@ -935,7 +935,7 @@
         "wpackagist-plugin/anonymize-links": "<=1.1",
         "wpackagist-plugin/anonymous-restricted-content": "<=1.6.5",
         "wpackagist-plugin/another-events-calendar": "<=1.7.0",
-        "wpackagist-plugin/another-wordpress-classifieds-plugin": "< 4.4.9.0-dev",
+        "wpackagist-plugin/another-wordpress-classifieds-plugin": "<= 4.4.10.0",
         "wpackagist-plugin/anps_theme_plugin": "<=1.1.1",
         "wpackagist-plugin/ansar-import": "<=2.1.2",
         "wpackagist-plugin/anspress-question-answer": "4.4.4",
