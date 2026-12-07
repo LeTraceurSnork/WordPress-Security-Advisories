@@ -2989,7 +2989,7 @@
         "wpackagist-plugin/coon-google-maps": "<=1.0",
         "wpackagist-plugin/coordinadora": "<=1.1.31",
         "wpackagist-plugin/copify": "<=1.3.0",
-        "wpackagist-plugin/copy-delete-posts": "<= 1.5.6.0",
+        "wpackagist-plugin/copy-delete-posts": "< 1.5.8.0-dev",
         "wpackagist-plugin/copy-link": "<=1.1",
         "wpackagist-plugin/copy-me": "<=1.0.0",
         "wpackagist-plugin/copy-menu": "<=1.0",
