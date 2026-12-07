@@ -7018,6 +7018,7 @@
         "wpackagist-plugin/language-field": "<=0.9",
         "wpackagist-plugin/language-icons-flags-switcher": "<=2.2",
         "wpackagist-plugin/language-switcher": "<=3.7.13",
+        "wpackagist-plugin/language-switcher-for-divi-polylang": "<=1.1.4",
         "wpackagist-plugin/language-switcher-for-transposh": "<=1.5.9",
         "wpackagist-plugin/laposta": "<=1.12",
         "wpackagist-plugin/laposta-signup-basic": "<=1.4.1",
