@@ -16080,6 +16080,7 @@
         "wpackagist-plugin/wpzoom-forms": "<=2.0.7",
         "wpackagist-plugin/wpzoom-portfolio": "<= 1.4.33.0",
         "wpackagist-plugin/wpzoom-shortcodes": "<=1.0.5",
+        "wpackagist-plugin/wpzoom-video-popup-block": ">=1.1.2,<=1.1.8",
         "wpackagist-plugin/wr-age-verification": "<= 2.0.0.0",
         "wpackagist-plugin/wr-contactform": "<1.1.10",
         "wpackagist-plugin/wr-price-list-for-woocommerce": "<=1.0.8",
