@@ -15042,6 +15042,7 @@
         "wpackagist-plugin/wp-hrm-lite-human-resource-management-system": "<=1.1",
         "wpackagist-plugin/wp-htaccess-control": "<=3.5.1",
         "wpackagist-plugin/wp-html-author-bio-by-ahmad-awais": "<=1.2.0",
+        "wpackagist-plugin/wp-html-compression": "<=0.5.8",
         "wpackagist-plugin/wp-html-mail": "<= 3.4.0.0",
         "wpackagist-plugin/wp-html-page-sitemap": "<=2.2",
         "wpackagist-plugin/wp-html-sitemap": "<=1.2",
