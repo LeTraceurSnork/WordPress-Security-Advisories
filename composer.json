@@ -10817,6 +10817,7 @@
         "wpackagist-plugin/sello-channelconnector": "<=1.6.3",
         "wpackagist-plugin/sellsy": "<=2.3.3",
         "wpackagist-plugin/sem-author-image": "<=4.9.3",
+        "wpackagist-plugin/sem-external-links": "<=6.8.1",
         "wpackagist-plugin/sem-wysiwyg": "<=1.0",
         "wpackagist-plugin/sema-api": "<= 5.27.0.0",
         "wpackagist-plugin/semalt": "<=1.1.3",
