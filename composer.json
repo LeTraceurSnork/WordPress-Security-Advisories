@@ -1609,7 +1609,7 @@
         "wpackagist-plugin/birthdays-widget": "<=1.7.18",
         "wpackagist-plugin/bit-assist": "<= 1.8.1.0",
         "wpackagist-plugin/bit-form": "<= 3.2.0.0",
-        "wpackagist-plugin/bit-integrations": "<= 2.10.6.0",
+        "wpackagist-plugin/bit-integrations": "<= 2.11.1.0",
         "wpackagist-plugin/bit-pi": "<=1.31.0",
         "wpackagist-plugin/bit-smtp": "<=1.2.2",
         "wpackagist-plugin/bitcoin-donate-button": "<=1.0",
