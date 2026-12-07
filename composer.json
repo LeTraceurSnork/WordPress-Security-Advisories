@@ -5475,7 +5475,7 @@
         "wpackagist-plugin/gdpr-compliant-recaptcha-for-all-forms": "<= 5.1.0.0",
         "wpackagist-plugin/gdpr-consent-manager": "<=1.0.0",
         "wpackagist-plugin/gdpr-cookie-compliance": "<= 5.0.0.0",
-        "wpackagist-plugin/gdpr-cookie-consent": "<= 4.4.6.0",
+        "wpackagist-plugin/gdpr-cookie-consent": "<= 4.5.0.0",
         "wpackagist-plugin/gdpr-cookie-notice": "<=1.2.0",
         "wpackagist-plugin/gdpr-data-request-form": "<= 1.7.1.0",
         "wpackagist-plugin/gdpr-framework": "<= 2.5.0.0",
