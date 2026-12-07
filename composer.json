@@ -9636,7 +9636,7 @@
         "wpackagist-plugin/premmerce-redirect-manager": "<= 1.0.12.0",
         "wpackagist-plugin/premmerce-search": "<= 2.2.7.0",
         "wpackagist-plugin/premmerce-user-roles": "<= 1.0.13.0",
-        "wpackagist-plugin/premmerce-woocommerce-brands": "<= 1.2.13.0",
+        "wpackagist-plugin/premmerce-woocommerce-brands": "<= 1.2.16.0",
         "wpackagist-plugin/premmerce-woocommerce-multi-currency": ">=2.0,<=2.3.4",
         "wpackagist-plugin/premmerce-woocommerce-pinterest": ">=1.1,<=1.2.3",
         "wpackagist-plugin/premmerce-woocommerce-product-bundles": ">=1.0,<=1.0.9",
