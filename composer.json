@@ -12508,7 +12508,7 @@
         "wpackagist-plugin/thegem-elements-elementor": "< 5.12.1.1-dev",
         "wpackagist-plugin/thegem-importer": "<=5.10.5",
         "wpackagist-plugin/thegov-core": "<2.0.23",
-        "wpackagist-plugin/themarketer": "<=1.4.7",
+        "wpackagist-plugin/themarketer": "<= 1.5.9.0",
         "wpackagist-plugin/theme-blvd-layout-builder": "<=2.0.1",
         "wpackagist-plugin/theme-blvd-responsive-google-maps": "<=1.0.2",
         "wpackagist-plugin/theme-blvd-shortcodes": "<=1.6.8",
