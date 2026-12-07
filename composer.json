@@ -11568,6 +11568,7 @@
         "wpackagist-plugin/slp-extenders": ">=5.6.0,<=6.1.1",
         "wpackagist-plugin/slp-gravity-forms-locations": ">=5.5.1,<=6.1.1",
         "wpackagist-plugin/sm-page-duplicator": "<=1.0.0",
+        "wpackagist-plugin/smaily-connect": "<=3.24.0",
         "wpackagist-plugin/smaily-for-wp": "<= 3.1.6.0",
         "wpackagist-plugin/small-package-quotes-fedex-edition": "<=4.3.1",
         "wpackagist-plugin/small-package-quotes-purolator-edition": "<=3.6.4",
